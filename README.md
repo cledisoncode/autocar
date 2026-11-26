@@ -34,7 +34,9 @@
 
 </ul>
 
-Fluxo do sistema
+<h3>Fluxo do sistema</h3>
+
+<p>Aplicativo Expo → API Node.js/Express no Render → PostgreSQL no Supabase</p>
 
 <h2>🛠️ Tecnologias</h2>
 <ul>
