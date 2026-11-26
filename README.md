@@ -39,6 +39,14 @@
 <p>Aplicativo Expo → API Node.js/Express no Render → PostgreSQL no Supabase</p>
 
 <h2>🛠️ Tecnologias</h2>
+<p align="center">
+  <img src="https://img.shields.io/badge/node.js-%236DA55F.svg?style=for-the-badge&logo=node.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB"/>
+  <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Supabase-%233ECF8E.svg?style=for-the-badge&logo=supabase&logoColor=white"/>
+ 
+  <img src="https://img.shields.io/badge/expo-%231C1E24.svg?style=for-the-badge&logo=expo&logoColor=#D04A37"/>
+</p>
 <ul>
   <li>Backend: Node.js, Express e Sequelize</li>
   
