@@ -1,6 +1,6 @@
 <h1>Sistema de Controle de Estoque e Finanças - App Mobile</h1>
-<p>Projeto Extensionista - Programação para Dispositivos Móveis em Android - 2026.2 - Projeto desenvolvido para a empresa "Autocar Estética Automotiva"</p>
-<p>Aplicativo desenvolvido para  o gerenciamento da empresa, com recursos para produtos, estoque e serviços.</p>
+<p>Projeto Extensionista - Programação para Dispositivos Móveis em Android - 2026.2</p>
+<p>  Projeto desenvolvido para a empresa "Autocar Estética Automotiva" para  o gerenciamento da empresa, com recursos para produtos, estoque, serviços e finanças.</p>
 
 <h2>Participantes</h2>
 <ul>
@@ -40,12 +40,14 @@
 
 <h2>🛠️ Tecnologias</h2>
 <p align="center">
+  <img src="https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
+  <img src="https://img.shields.io/badge/expo-%231C1E24.svg?style=for-the-badge&logo=expo&logoColor=#D04A37"/>
   <img src="https://img.shields.io/badge/node.js-%236DA55F.svg?style=for-the-badge&logo=node.js&logoColor=white"/>
   <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB"/>
   <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Supabase-%233ECF8E.svg?style=for-the-badge&logo=supabase&logoColor=white"/>
  
-  <img src="https://img.shields.io/badge/expo-%231C1E24.svg?style=for-the-badge&logo=expo&logoColor=#D04A37"/>
+  
 </p>
 <ul>
   <li>Backend: Node.js, Express e Sequelize</li>
