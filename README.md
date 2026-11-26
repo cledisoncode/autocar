@@ -1,5 +1,6 @@
 <h1>Sistema de Controle de Estoque e Finanças - App Mobile</h1>
-Projeto Extensionista - Programação para Dispositivos Móveis em Android - 2026.2 - Projeto desenvolvido para a empresa "Autocar Estética Automotiva"
+<p>Projeto Extensionista - Programação para Dispositivos Móveis em Android - 2026.2 - Projeto desenvolvido para a empresa "Autocar Estética Automotiva"</p>
+<p>Aplicativo desenvolvido para  o gerenciamento da empresa, com recursos para produtos, estoque e serviços.</p>
 
 <h2>Participantes</h2>
 <ul>
@@ -11,3 +12,43 @@ Projeto Extensionista - Programação para Dispositivos Móveis em Android - 202
 </ul>
 
 <p>Orientador: Prof. Fábio dos Santos</p>
+
+<h2>Minha contribuição: Backend</h2>
+
+<p>Atuei no desenvolvimento do backend, responsável pela comunicação entre o aplicativo e os dados do sistema. Entre as funcionalidades implementadas estão:</p>
+
+<ul>
+  <li>Criação de uma API REST com Node.js e Express.</li>
+  
+  <li>Autenticação de usuários e proteção de rotas com JWT.</li>
+  
+  <li>Regras de negócio e validação dos dados recebidos pela API.</li>
+  
+  <li>Persistência dos dados no PostgreSQL usando Sequelize.</li>
+  
+  <li>Operações relacionadas a produtos, compras, estoque, serviços e relatórios.</li>
+  
+  <li>Armazenamento de imagens de produtos no Supabase Storage.</li>
+  
+  <li>Fluxo de recuperação de senha com código enviado por e-mail pela Brevo.</li>
+
+</ul>
+
+Fluxo do sistema
+
+<h2>🛠️ Tecnologias</h2>
+<ul>
+  <li>Backend: Node.js, Express e Sequelize</li>
+  
+  <li>Banco de dados: PostgreSQL com Supabase</li>
+  
+  <li>Hospedagem da API: Render</li>
+  
+  <li>Armazenamento de imagens: Supabase Storage</li>
+  
+  <li>Envio de e-mails: Brevo</li>
+  
+  <li>Autenticação: JWT</li>
+  
+  <li>Aplicativo: React Native com Expo</li>
+</ul>
